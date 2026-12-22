@@ -4,3 +4,5 @@ skills = ["Python", "Django","React","SQL"]
 for skill in skills:
     if skill.lower() in text.lower():
         print("found:", skill)
+
+print("skill check completed")
